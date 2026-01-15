@@ -1,0 +1,7 @@
+{
+  "name": "KidneyPlusbyNephroPlus",
+  "description": "An AI-assisted digital health platform designed to help users prevent or manage early-stage kidney disease through guided lifestyle modification, personalized health tracking, education, and doctor-supported tools.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}

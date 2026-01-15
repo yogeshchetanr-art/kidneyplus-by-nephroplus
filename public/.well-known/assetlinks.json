@@ -1,0 +1,12 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "app.run.us_west1.kidneyplusbynephroplus_231544693385.twa",
+      "sha256_cert_fingerprints": [
+        "90:67:FF:2B:66:19:87:3C:79:2E:59:60:DB:B7:24:53:1D:8F:92:6D:38:87:95:81:40:F7:2E:54:4D:F3:D3:DA"
+      ]
+    }
+  }
+]

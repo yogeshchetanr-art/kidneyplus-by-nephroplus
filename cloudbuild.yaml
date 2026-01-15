@@ -1,0 +1,12 @@
+steps:
+  - name: "gcr.io/cloud-builders/docker"
+    args:
+      - "build"
+      - "-t"
+      - "us-west1-docker.pkg.dev/gen-lang-client-0424475693/kidneyplus-repo/kidneyplusbynephroplus:latest"
+      - "--build-arg"
+      - "VITE_GEMINI_API_KEY=${_VITE_GEMINI_API_KEY}"
+      - "."
+
+images:
+  - "us-west1-docker.pkg.dev/gen-lang-client-0424475693/kidneyplus-repo/kidneyplusbynephroplus:latest"
